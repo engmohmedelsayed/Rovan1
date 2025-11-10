@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+}
+/*.father{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border: 20px;
+    gap: 10px;
+}
+
+img{
+    width: 60px;
+    height: 300px;
+    border-radius: 20%;
+     transition: 3s;
+     position: relative;
+}
+span{
+    position: relative;
+    top: 0px;
+    right: 50px;
+}
+
+img:active{
+    
+    width: 260px;
+   
+
+}
+/*
+div span{
+    
+}*/
+section{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+
+section .mm{
+    width: 200px ;
+    height: 200px;
+    background: white;
+    border-radius: 100% 0% 0 0;
+    border: 2px solid black;
+}
+section .mm:hover{
+    transform: scale(1.2);
+    background-color: blanchedalmond;
+}
+
+section .kk{
+    width: 200px ;
+    height: 200px;
+    background: white;
+    border-radius: 0 00% 00% 100%;
+    border: 2px solid black;
+}
+section .kk:hover{
+    transform: scale(1.2);
+    background-color: rgb(23, 170, 167);
+}
+
+
+
+
+section .hh{
+    width: 200px ;
+    height: 200px;
+    background: white;
+    border-radius: 0 100% 0 0;
+    border: 2px solid black;
+}
+section .hh:hover{
+    transform: scale(1.2);
+    background-color: rgb(195, 121, 9);
+}
+
+section .uu{
+    width: 200px ;
+    height: 200px;
+    background: white;
+    border-radius: 00% 00% 100% 0;
+    border: 2px solid black;
+}
+section .uu:hover{
+    transform: scale(1.2);
+    background-color: rgb(15, 41, 188);
+}
